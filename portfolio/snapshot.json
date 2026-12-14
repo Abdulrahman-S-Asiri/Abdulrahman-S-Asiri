@@ -1,11 +1,11 @@
 {
-  "checked_on": "2026-12-13",
+  "checked_on": "2026-12-14",
   "discovered": [],
   "discovery_status": "current",
   "projects": {
     "bidaya": {
       "archived": false,
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "language": "Python",
       "release": null,
       "release_status": "current",
@@ -17,7 +17,7 @@
     },
     "cyber-awareness": {
       "archived": false,
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "language": "CSS",
       "release": null,
       "release_status": "current",
@@ -29,7 +29,7 @@
     },
     "data-science-basics": {
       "archived": false,
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "language": "Jupyter Notebook",
       "release": null,
       "release_status": "current",
@@ -41,7 +41,7 @@
     },
     "mindmaps": {
       "archived": false,
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "language": "HTML",
       "release": null,
       "release_status": "current",
@@ -53,7 +53,7 @@
     },
     "saudi-market-intelligence": {
       "archived": false,
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "language": "HTML",
       "release": null,
       "release_status": "current",
@@ -65,7 +65,7 @@
     },
     "sentiment-insight": {
       "archived": false,
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "language": "Python",
       "release": null,
       "release_status": "current",
@@ -77,7 +77,7 @@
     },
     "tasamuh-vr": {
       "archived": false,
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "language": "JavaScript",
       "release": null,
       "release_status": "current",
