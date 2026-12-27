@@ -95,7 +95,7 @@ The wall shows my public GitHub activity as of 2026-12-27 (UTC).
 | <a href="https://github.com/Abdulrahman-S-Asiri/Bidaya_v2">Bidaya</a> | Current · 2026-12-27 | 2026-02-02 | None reported | None reported |
 | <a href="https://github.com/Abdulrahman-S-Asiri/Data_Science_Basics">Data Science Basics</a> | Current · 2026-12-27 | 2026-02-24 | None reported | None reported |
 | <a href="https://github.com/Abdulrahman-S-Asiri/sentiment-analysis-project-Final">Sentiment Insight</a> | Current · 2026-12-27 | 2026-10-30 | None reported | None reported |
-| <a href="https://github.com/Abdulrahman-S-Asiri/Mindmaps">Mindmaps Encyclopedia</a> | Current · 2026-12-27 | 2026-03-01 | None reported | None reported |
+| <a href="https://github.com/Abdulrahman-S-Asiri/Mindmaps">Mindmaps Encyclopedia</a> | Current · 2026-12-27 | 2026-12-27 | None reported | None reported |
 | <a href="https://github.com/Abdulrahman-S-Asiri/tasamuh-vr">Tasamuh VR</a> | Current · 2026-12-27 | 2026-08-02 | None reported | None reported |
 | <a href="https://github.com/Abdulrahman-S-Asiri/Cyber-Awareness">Cyber-Awareness</a> | Current · 2026-12-27 | 2025-12-19 | None reported | None reported |
 
