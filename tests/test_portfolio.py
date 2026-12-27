@@ -185,13 +185,14 @@ class PortfolioTests(unittest.TestCase):
                 self.assertNotIn("activity", "".join(header.itertext()))
                 self.assertNotIn("Less", "".join(header.itertext()))
 
-    def test_header_offers_arabic_to_arabic_readers_and_english_to_everyone_else(self):
+    def test_header_offers_arabic_to_readers_from_every_region_and_english_to_everyone_else(self):
         for name, header in self.headers(p.render(self.registry, self.current(), self.readme)).items():
             with self.subTest(name):
                 switch, = [element for element in header.iter() if element.tag.endswith("switch")]
-                arabic, english = switch
+                arabic, regional, english = switch
                 self.assertEqual((arabic.get("systemLanguage"), english.get("systemLanguage")), ("ar", None))
-                for element, language in ((arabic, "ar"), (english, "en")):
+                self.assertLessEqual({"ar-SA", "ar-EG", "ar-AE"}, set(regional.get("systemLanguage").split(",")))
+                for element, language in ((arabic, "ar"), (regional, "ar"), (english, "en")):
                     spoken = " ".join("".join(line.itertext()) for line in element.iter() if line.tag.endswith("text"))
                     self.assertIn(self.registry["profile"]["intro"][language], spoken)
 

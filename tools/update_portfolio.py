@@ -27,7 +27,8 @@ REPO = re.compile(r"[A-Za-z0-9_.-]{1,100}\Z")
 WEEKS = 52
 LEVELS = (1, 4, 10, 20)  # weekly contributions that earn the next painted layer
 LAYERS = (("red", .34), ("yellow", .56), ("green", .78), ("blue", 1))
-LEGEND = {"en": ("Less", "More", 2.4), "ar": ("أقل", "أكثر", 1.6)}  # the number is the width of the last word in ems
+LEGEND = {"en": ("Less", "More", 36), "ar": ("أقل", "أكثر", 24)}  # the number is the width of the last word
+ARABIC_REGIONS = ",".join(f"ar-{country}" for country in "AE BH DJ DZ EG IQ JO KM KW LB LY MA MR OM PS QA SA SD SO SY TN YE".split())
 THEMES = {
     "dark": {"gypsum": "#f3f3ee", "black": "#0d1117", "ink": "#f3f3ee", "soft": "#9aa4af", "red": "#e0433a", "yellow": "#f5b82e", "green": "#31a066", "blue": "#3b82d6"},
     "light": {"gypsum": "#ffffff", "black": "#111418", "ink": "#111418", "soft": "#57606a", "red": "#d1382c", "yellow": "#f3b229", "green": "#23895a", "blue": "#2566b8"},
@@ -471,7 +472,7 @@ def signature(language, profile, lettering, top, width, mobile, with_legend, col
     """Name, introduction and legend, measured from the side where the language starts."""
     name, rtl = lettering[language], language == "ar"
     scale = {"en": .0325, "ar": .0385}[language] if mobile else {"en": .046, "ar": .054}[language]
-    name_y, intro_y, legend_y, legend_size = (top + 92, top + 130, top + 28, 15) if mobile else (top + 56, top + 100, top + 38, 13)
+    name_y, intro_y, legend_y = (top + 92, top + 130, top + 28) if mobile else (top + 56, top + 100, top + 38)
 
     def at(offset):
         return width - offset if rtl else offset
@@ -482,8 +483,8 @@ def signature(language, profile, lettering, top, width, mobile, with_legend, col
         body += text(at(0), intro_y + 25 * i, words, 17, colors["soft"])
     if with_legend:
         less, more, more_width = LEGEND[language]
-        first = round(width - more_width * legend_size) - 124
-        body += text(at(first - 20), legend_y + 4.5, less, legend_size, colors["soft"], anchor="end") + text(at(width), legend_y + 4.5, more, legend_size, colors["soft"], anchor="end")
+        first = width - more_width - 124
+        body += text(at(first - 20), legend_y + 4.5, less, 15, colors["soft"], anchor="end") + text(at(width), legend_y + 4.5, more, 15, colors["soft"], anchor="end")
         for level in range(len(LAYERS) + 1):
             x = at(first + 26 * level)
             body += line(diamond(x, legend_y, 11, 17), colors["ink"], .9) + week_mark(level, x, legend_y, 9.5, 14.7, colors)
@@ -511,7 +512,9 @@ def hero(registry, activity, lettering, theme, mobile=False):
         body += painted
     body += line(f"M0 {top + 2.8}H{width}", colors["yellow"], 2.6) + line(f"M0 {top + 5.3}H{width}", colors["ink"])
     arabic, english = (signature(language, profile, lettering, top + 6, width, mobile, bool(activity), colors) for language in ("ar", "en"))
-    body += f'<switch><g systemLanguage="ar" direction="rtl">{arabic}</g><g>{english}</g></switch>'
+    # Older Safari matches only a plain "ar", while Chrome and Firefox need the visitor's exact region.
+    versions = "".join(f'<g systemLanguage="{tags}" direction="rtl">{arabic}</g>' for tags in ("ar", ARABIC_REGIONS))
+    body += f"<switch>{versions}<g>{english}</g></switch>"
     return svg(width, top + (194 if mobile else 114), profile["name"]["en"], header_text(registry, activity), body, theme, background=False)
 
 
