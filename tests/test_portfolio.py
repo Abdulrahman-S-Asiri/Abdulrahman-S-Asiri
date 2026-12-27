@@ -1,4 +1,5 @@
 import copy
+from datetime import date, timedelta
 from html.parser import HTMLParser
 import importlib.util
 import json
@@ -27,7 +28,14 @@ def registry():
 
 
 def empty():
-    return {"version": 1, "checked_on": None, "discovery_status": "stale", "discovered": [], "projects": {}}
+    return {"version": 1, "checked_on": None, "discovery_status": "stale", "discovered": [], "projects": {}, "activity": None}
+
+
+def calendar(weekly_counts, first_day="2025-10-05"):
+    start = date.fromisoformat(first_day)
+    weeks = [{"firstDay": (start + timedelta(weeks=i)).isoformat(), "contributionDays": [{"contributionCount": count}, {"contributionCount": 0}]}
+             for i, count in enumerate(weekly_counts)]
+    return {"data": {"user": {"contributionsCollection": {"contributionCalendar": {"weeks": weeks}}}}}
 
 
 def metadata(owner, name, **extra):
@@ -35,7 +43,7 @@ def metadata(owner, name, **extra):
 
 
 class FakeAPI:
-    def __init__(self, config, discovery=None, metadata_error=None, optional_error=None, private=False, release=None, runs=None):
+    def __init__(self, config, discovery=None, metadata_error=None, optional_error=None, private=False, release=None, runs=None, activity=None):
         self.config = config
         self.discovery = discovery or []
         self.metadata_error = metadata_error
@@ -43,6 +51,7 @@ class FakeAPI:
         self.private = private
         self.release = release
         self.runs = [] if runs is None else runs
+        self.activity = calendar([0] * 53) if activity is None else activity
         self.calls = []
 
     def get(self, path):
@@ -65,6 +74,11 @@ class FakeAPI:
             raise self.metadata_error
         name = path.rsplit("/", 1)[-1]
         return metadata(self.config["owner"], name, private=self.private)
+
+    def contributions(self, owner):
+        if isinstance(self.activity, Exception):
+            raise self.activity
+        return self.activity
 
 
 class Markup(HTMLParser):
@@ -119,19 +133,96 @@ class PortfolioTests(unittest.TestCase):
         for project in private_projects:
             self.assertNotIn(project["name"], evidence)
 
-    def test_gallery_serves_banner_map_and_all_cards_in_four_variants(self):
+    def headers(self, outputs):
+        headers = {name: ET.fromstring(content) for name, content in outputs.items() if name.startswith("assets/portfolio/hero-")}
+        self.assertEqual(len(headers), 4)
+        return headers
+
+    def test_activity_keeps_the_latest_52_weeks_and_their_first_day(self):
+        result = p.refresh(self.registry, empty(), FakeAPI(self.registry, activity=calendar(range(53))), "2026-10-09")
+        self.assertEqual(result["activity"], {"checked_on": "2026-10-09", "first_week": "2025-10-12", "weeks": list(range(1, 53))})
+
+    def test_failed_or_malformed_activity_keeps_the_last_saved_weeks(self):
+        previous = p.refresh(self.registry, empty(), FakeAPI(self.registry, activity=calendar(range(53))), "2026-10-09")
+        failures = {
+            "denied": p.SourceError(403),
+            "query error": {"data": None, "errors": [{"message": "denied"}]},
+            "unknown user": {"data": {"user": None}},
+            "empty calendar": calendar([]),
+            "short calendar": calendar([1] * 20),
+            "negative count": calendar([-1] * 53),
+            "not a list": [],
+        }
+        for name, activity in failures.items():
+            with self.subTest(name):
+                result = p.refresh(self.registry, previous, FakeAPI(self.registry, activity=activity), "2026-10-10")
+                self.assertEqual(result["activity"], previous["activity"])
+                self.assertEqual(result["projects"]["saudi-market-intelligence"]["checked_on"], "2026-10-10")
+
+    def test_snapshot_rejects_malformed_activity(self):
+        valid = self.current()["activity"]
+        for name, change in {"extra field": {"repository": "secret"}, "missing week": {"weeks": [0] * 51}, "text count": {"weeks": ["1"] * 52}, "bad date": {"first_week": "soon"}}.items():
+            with self.subTest(name), self.assertRaises(ValueError):
+                p.validate_snapshot(self.registry, {**self.current(), "activity": {**valid, **change}})
+
+    def test_header_draws_one_diamond_per_week_with_more_layers_for_busier_weeks(self):
+        counts = [0, 1, 3, 4, 9, 10, 19, 20, 500]
+        snapshot = p.refresh(self.registry, empty(), FakeAPI(self.registry, activity=calendar([0] * 44 + counts)), "2026-10-09")
+        for name, header in self.headers(p.render(self.registry, snapshot, self.readme)).items():
+            theme = p.THEMES[name.rsplit("-", 1)[1].removesuffix(".svg")]
+            paints = {theme[color] for color in ("red", "yellow", "green", "blue")}
+            weeks = [element for element in header.iter() if "week" in element.get("class", "").split()]
+            layers = [len({shape.get("fill") for shape in week.iter()} & paints) for week in weeks]
+            with self.subTest(name):
+                self.assertEqual(layers, [0] * 43 + [0, 1, 1, 2, 2, 3, 3, 4, 4])
+
+    def test_header_without_activity_makes_no_claim_about_it(self):
+        self.assertIn("GitHub activity", p.render(self.registry, self.current(), self.readme)["README.md"])
+        outputs = p.render(self.registry, empty(), self.readme)
+        self.assertNotIn("GitHub activity", outputs["README.md"])
+        for name, header in self.headers(outputs).items():
+            with self.subTest(name):
+                self.assertNotIn("activity", "".join(header.itertext()))
+                self.assertNotIn("Less", "".join(header.itertext()))
+
+    def test_header_offers_arabic_to_arabic_readers_and_english_to_everyone_else(self):
+        for name, header in self.headers(p.render(self.registry, self.current(), self.readme)).items():
+            with self.subTest(name):
+                switch, = [element for element in header.iter() if element.tag.endswith("switch")]
+                arabic, english = switch
+                self.assertEqual((arabic.get("systemLanguage"), english.get("systemLanguage")), ("ar", None))
+                for element, language in ((arabic, "ar"), (english, "en")):
+                    spoken = " ".join("".join(line.itertext()) for line in element.iter() if line.tag.endswith("text"))
+                    self.assertIn(self.registry["profile"]["intro"][language], spoken)
+
+    def test_changed_name_needs_new_lettering(self):
+        for language in ("en", "ar"):
+            config = registry()
+            config["profile"]["name"][language] = "Someone Else"
+            with self.subTest(language), self.assertRaises(ValueError):
+                p.render(config, empty(), self.readme)
+
+    def test_header_motion_runs_only_for_visitors_who_accept_motion(self):
+        for name, header in self.headers(p.render(self.registry, self.current(), self.readme)).items():
+            css = "".join(element.text for element in header.iter() if element.tag.endswith("style"))
+            optional = re.search(r"@media \(prefers-reduced-motion:no-preference\)\{.*?\}\}", css)
+            with self.subTest(name):
+                self.assertIn("animation:", optional.group())
+                self.assertNotIn("animation:", css.replace(optional.group(), ""))
+
+    def test_gallery_serves_header_map_and_all_cards_in_four_variants(self):
         config = full_registry()
         snapshot = p.refresh(config, empty(), FakeAPI(config), "2026-10-09")
         outputs = p.render(config, snapshot, self.readme)
         tags = Markup(outputs["README.md"])
-        ids = ["banner", "map"] + [q["id"] for q in config["projects"]]
+        ids = ["hero", "map"] + [q["id"] for q in config["projects"]]
         expected_assets = set()
         for asset_id in ids:
             prefix = f"assets/portfolio/{asset_id}"
             expected = []
             for mobile in (True, False):
                 for theme in ("dark", "light"):
-                    media = ("(max-width: 600px) and " if mobile else "") + f"(prefers-color-scheme: {theme})"
+                    media = ("(max-width: 900px) and " if mobile else "") + f"(prefers-color-scheme: {theme})"
                     path = f"{prefix}{'-mobile' if mobile else ''}-{theme}.svg"
                     expected.append((media, path))
                     expected_assets.add(path)
@@ -251,7 +342,7 @@ class PortfolioTests(unittest.TestCase):
         card = outputs["assets/portfolio/bidaya-dark.svg"]
         self.assertIn("SOURCE UNAVAILABLE", card)
         self.assertNotIn(previous["projects"]["bidaya"]["url"], card)
-        self.assertFalse(any(q["href"].startswith("https://") for q in Markup(readme).attributes("a") if "href" in q))
+        self.assertEqual([q["href"] for q in Markup(readme).attributes("a") if q.get("href", "").startswith("https://")], [p.QATT_URL])
 
     def test_archived_registered_project_stays_linked_and_labelled(self):
         snapshot = self.current()
@@ -428,6 +519,7 @@ class PortfolioTests(unittest.TestCase):
             tags = {el.tag.rsplit("}", 1)[-1] for el in root.iter()}
             self.assertTrue({"title", "desc", "text"} <= tags)
             self.assertFalse({"script", "image", "foreignObject", "animate"} & tags)
+            self.assertNotRegex(content, r"@import|url\((?!#)|\shref=|\son\w+=")
         self.assertNotIn("<script>", outputs["README.md"])
 
     def test_malicious_links_paths_and_duplicate_ids_are_rejected(self):
@@ -478,6 +570,18 @@ class PortfolioTests(unittest.TestCase):
         for path in ("https://evil.example", "/repos/../secret", "/user/installations"):
             with self.assertRaises(ValueError):
                 client.get(path)
+
+    def test_contribution_request_asks_for_daily_counts_and_no_repositories(self):
+        client = p.GitHub()
+        with patch.object(client.opener, "open", side_effect=URLError("network failure")) as opener, patch.object(p.time, "sleep"):
+            with self.assertRaises(p.SourceError):
+                client.contributions("owner")
+        request = opener.call_args.args[0]
+        body = json.loads(request.data)
+        self.assertEqual((request.full_url, request.get_method()), ("https://api.github.com/graphql", "POST"))
+        self.assertEqual(body["variables"], {"login": "owner"})
+        self.assertIn("contributionCount", body["query"])
+        self.assertNotIn("repositor", body["query"].lower())
 
     def test_rate_limited_403_is_distinct_from_permission_denial(self):
         client = p.GitHub()

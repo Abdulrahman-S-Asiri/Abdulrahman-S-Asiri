@@ -3,10 +3,14 @@
   "owner": "Abdulrahman-S-Asiri",
   "discovery_topic": "portfolio-profile",
   "profile": {
-    "name": "Abdulrahman Saad Asiri",
-    "role": "Data Engineer at stc",
-    "direction": "Data → AI → Decisions",
-    "location": "Riyadh, Saudi Arabia"
+    "name": {
+      "en": "Abdulrahman Saad Asiri",
+      "ar": "عبدالرحمن سعد عسيري"
+    },
+    "intro": {
+      "en": "Data engineer at stc. I build data systems, Arabic AI applications and tools for market research.",
+      "ar": "مهندس بيانات في stc. أبني أنظمة بيانات وتطبيقات ذكاء اصطناعي عربية وأدوات لأبحاث السوق."
+    }
   },
   "projects": [
     {

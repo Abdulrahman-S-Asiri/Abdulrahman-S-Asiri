@@ -2,20 +2,22 @@
 <!-- portfolio:start -->
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/banner-mobile-dark.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/portfolio/banner-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/banner-light.svg">
-  <img src="assets/portfolio/banner-light.svg" width="100%" alt="Abdulrahman Saad Asiri · Data Engineer at stc · Data → AI → Decisions · Riyadh, Saudi Arabia">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/hero-mobile-dark.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/portfolio/hero-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/hero-light.svg">
+  <img src="assets/portfolio/hero-light.svg" width="100%" alt="Abdulrahman Saad Asiri. Data engineer at stc. I build data systems, Arabic AI applications and tools for market research. The painted wall has one diamond for each week of public GitHub activity since 2026-01-04. Busier weeks have more layers.">
 </picture>
+
+<p>Each diamond is one week of my public GitHub activity. More layers, more work.<br>Inspired by <a href="https://ich.unesco.org/en/RL/al-qatt-al-asiri-female-traditional-interior-wall-decoration-01261">Al-Qatt Al-Asiri</a>, painted by the women of Asir.</p>
 
 <p align="center">Public sources checked on <strong>2026-12-27 UTC</strong> · 7/7 source checks succeeded</p>
 
 <p align="center"><a href="#selected-work">Selected work</a> · <a href="#research-and-community">Research</a></p>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/map-mobile-dark.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/portfolio/map-mobile-light.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/map-mobile-dark.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/portfolio/map-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/map-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/map-light.svg">
   <img src="assets/portfolio/map-light.svg" width="100%" alt="Project themes: data, AI, markets and engineering">
@@ -27,50 +29,50 @@
 
 <p align="center">
 <a href="https://github.com/Abdulrahman-S-Asiri/saudi-market-intelligence"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/saudi-market-intelligence-mobile-dark.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/portfolio/saudi-market-intelligence-mobile-light.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/saudi-market-intelligence-mobile-dark.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/portfolio/saudi-market-intelligence-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/saudi-market-intelligence-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/saudi-market-intelligence-light.svg">
   <img src="assets/portfolio/saudi-market-intelligence-light.svg" width="400" alt="Saudi Market Intelligence · Research tools for Tadawul: stock scanning, prediction workflows and portfolio analysis.">
 </picture></a>
 <a href="https://github.com/Abdulrahman-S-Asiri/Bidaya_v2"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/bidaya-mobile-dark.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/portfolio/bidaya-mobile-light.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/bidaya-mobile-dark.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/portfolio/bidaya-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/bidaya-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/bidaya-light.svg">
   <img src="assets/portfolio/bidaya-light.svg" width="400" alt="Bidaya · An Arabic / English interview coach exploring voice input, feedback and resume analysis.">
 </picture></a>
 <a href="https://github.com/Abdulrahman-S-Asiri/Data_Science_Basics"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/data-science-basics-mobile-dark.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/portfolio/data-science-basics-mobile-light.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/data-science-basics-mobile-dark.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/portfolio/data-science-basics-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/data-science-basics-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/data-science-basics-light.svg">
   <img src="assets/portfolio/data-science-basics-light.svg" width="400" alt="Data Science Basics · A bilingual Arabic / English learning path from data fundamentals to applied notebooks.">
 </picture></a>
 <a href="https://github.com/Abdulrahman-S-Asiri/sentiment-analysis-project-Final"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/sentiment-insight-mobile-dark.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/portfolio/sentiment-insight-mobile-light.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/sentiment-insight-mobile-dark.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/portfolio/sentiment-insight-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/sentiment-insight-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/sentiment-insight-light.svg">
   <img src="assets/portfolio/sentiment-insight-light.svg" width="400" alt="Sentiment Insight · Transformer-based sentiment analysis with an inference API and a branded web interface.">
 </picture></a>
 <a href="https://github.com/Abdulrahman-S-Asiri/Mindmaps"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/mindmaps-mobile-dark.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/portfolio/mindmaps-mobile-light.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/mindmaps-mobile-dark.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/portfolio/mindmaps-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/mindmaps-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/mindmaps-light.svg">
   <img src="assets/portfolio/mindmaps-light.svg" width="400" alt="Mindmaps Encyclopedia · Interactive technical knowledge maps with generated HTML references and a navigation portal.">
 </picture></a>
 <a href="https://github.com/Abdulrahman-S-Asiri/tasamuh-vr"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/tasamuh-vr-mobile-dark.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/portfolio/tasamuh-vr-mobile-light.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/tasamuh-vr-mobile-dark.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/portfolio/tasamuh-vr-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/tasamuh-vr-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/tasamuh-vr-light.svg">
   <img src="assets/portfolio/tasamuh-vr-light.svg" width="400" alt="Tasamuh VR · An Arabic-first web VR experience exploring tolerance, justice and revenge.">
 </picture></a>
 <a href="https://github.com/Abdulrahman-S-Asiri/Cyber-Awareness"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/cyber-awareness-mobile-dark.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/portfolio/cyber-awareness-mobile-light.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/cyber-awareness-mobile-dark.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/portfolio/cyber-awareness-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/cyber-awareness-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/cyber-awareness-light.svg">
   <img src="assets/portfolio/cyber-awareness-light.svg" width="400" alt="Cyber-Awareness · Arabic cybersecurity awareness training with interactive scenarios and incident-response guidance.">
@@ -140,22 +142,22 @@ These curated summaries reuse scope already published in this profile. Private r
 
 <p align="center">
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/stock-agents-mobile-dark.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/portfolio/stock-agents-mobile-light.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/stock-agents-mobile-dark.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/portfolio/stock-agents-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/stock-agents-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/stock-agents-light.svg">
   <img src="assets/portfolio/stock-agents-light.svg" width="400" alt="Stock Agents: A private investment-analysis platform exploring specialized agents, market data and portfolio tools.">
 </picture>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/codeforge-mobile-dark.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/portfolio/codeforge-mobile-light.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/codeforge-mobile-dark.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/portfolio/codeforge-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/codeforge-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/codeforge-light.svg">
   <img src="assets/portfolio/codeforge-light.svg" width="400" alt="CodeForge: Private developer-workflow and platform tooling with infrastructure automation.">
 </picture>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/stock-101-mobile-dark.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/portfolio/stock-101-mobile-light.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/stock-101-mobile-dark.svg">
+  <source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="assets/portfolio/stock-101-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/stock-101-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/stock-101-light.svg">
   <img src="assets/portfolio/stock-101-light.svg" width="400" alt="Stock_101: A private Python workspace for stock-market research, technical review and organized observations.">
