@@ -1,45 +1,55 @@
 {
   "version": 1,
   "projects": {
-    "data-science-basics": {
-      "image": "data-science-basics.png",
-      "mobile_image": "data-science-basics-mobile.png",
-      "image_width": 720,
-      "caption": "Notebook example · K-means clustering with synthetic data.",
-      "steps": [
-        {"label": "Explore", "text": "Build a foundation with NumPy, pandas and visual exploration."},
-        {"label": "Experiment", "text": "Run the notebooks and inspect how the models behave."},
-        {"label": "Evaluate", "text": "Compare the exercise notebook with its worked solutions."}
-      ],
+    "saudi-market-intelligence": {
       "sources": [
-        {"label": "Exercise notebook", "path": "blob/043375eb72da8f4ade97860bd9674c3441ad49cc/Data_Science_Basics.ipynb"},
-        {"label": "Worked notebook", "path": "blob/043375eb72da8f4ade97860bd9674c3441ad49cc/Data_Science_Basics_Solve.ipynb"}
+        {"label": "Price loader", "path": "blob/7a43abebfd509111ec2f8452c440a79576922be3/saudi-stock-ai-analyzer/backend/data/data_loader.py#L22"},
+        {"label": "PyTorch model", "path": "blob/7a43abebfd509111ec2f8452c440a79576922be3/saudi-stock-ai-analyzer/backend/models/advanced_lstm.py#L407"},
+        {"label": "API routes", "path": "blob/7a43abebfd509111ec2f8452c440a79576922be3/saudi-stock-ai-analyzer/backend/api/routers/analysis.py#L11"}
       ]
     },
     "bidaya": {
       "image": "bidaya.png",
       "image_width": 380,
-      "caption": "Interface preview · Configure a bilingual interview practice session.",
-      "steps": [
-        {"label": "Prepare", "text": "Choose an interview context in the Arabic / English interface."},
-        {"label": "Practice", "text": "Work through interview questions and responses."},
-        {"label": "Reflect", "text": "Explore the feedback and resume-analysis features described in the project."}
-      ],
+      "caption": "Bidaya setup screen: job title, language, number of questions, interview mode, difficulty, voice and AI coach.",
       "sources": [
-        {"label": "Project guide", "path": "blob/ded111aa503513051378a9f3e7c7e789516ba4bd/README.md"},
-        {"label": "Interface source", "path": "blob/ded111aa503513051378a9f3e7c7e789516ba4bd/frontend/src/pages/Home.jsx"}
+        {"label": "Speech input", "path": "blob/ded111aa503513051378a9f3e7c7e789516ba4bd/frontend/src/pages/Call.jsx#L107"},
+        {"label": "Interview API", "path": "blob/ded111aa503513051378a9f3e7c7e789516ba4bd/backend/routes/interview.py#L206"},
+        {"label": "Answer feedback", "path": "blob/ded111aa503513051378a9f3e7c7e789516ba4bd/backend/services/interview_engine.py#L411"}
       ]
     },
-    "saudi-market-intelligence": {
-      "image": null,
-      "caption": "Architecture overview · From market data to research interfaces.",
-      "steps": [
-        {"label": "Collect", "text": "Market-data loaders supply prices and technical features."},
-        {"label": "Analyze", "text": "Python analysis and model modules expose research through FastAPI."},
-        {"label": "Inspect", "text": "React views organize stock analysis, scanning and portfolio research."}
-      ],
+    "data-science-basics": {
+      "first_step": "Open the notebook in Colab and run its cells in order. Colab asks you to sign in with Google before it runs code.",
       "sources": [
-        {"label": "Architecture and API", "path": "blob/7a43abebfd509111ec2f8452c440a79576922be3/README.md"}
+        {"label": "Exercise notebook", "path": "blob/043375eb72da8f4ade97860bd9674c3441ad49cc/Data_Science_Basics.ipynb"},
+        {"label": "Worked notebook", "path": "blob/043375eb72da8f4ade97860bd9674c3441ad49cc/Data_Science_Basics_Solve.ipynb"}
+      ]
+    },
+    "sentiment-insight": {
+      "sources": [
+        {"label": "Emotion scoring", "path": "blob/7cc612f5777c743880f39f80492b88fb35ea0aea/backend/load_model.py#L45"},
+        {"label": "Prediction API", "path": "blob/7cc612f5777c743880f39f80492b88fb35ea0aea/backend/routers/predict_router.py#L27"}
+      ]
+    },
+    "mindmaps": {
+      "first_step": "Pick a field from the menu, then click a branch to fold it.",
+      "sources": [
+        {"label": "Biology map script", "path": "blob/1bfb09e07c933b869bc0fd0f23c6a95bc7f178f5/src/biology_mindmap.py"},
+        {"label": "Menu page", "path": "blob/1bfb09e07c933b869bc0fd0f23c6a95bc7f178f5/index.html"}
+      ]
+    },
+    "tasamuh-vr": {
+      "first_step": "Choose a character, then walk through one of the two doors. Move with the arrow keys on a computer or the on-screen stick on a phone.",
+      "sources": [
+        {"label": "Story choices", "path": "blob/dbb8f88671c00ecd7a7682a34d6aea3612918ad3/js/config.js#L69"},
+        {"label": "Walk-through doors", "path": "blob/dbb8f88671c00ecd7a7682a34d6aea3612918ad3/js/doors.js#L218"},
+        {"label": "Movement", "path": "blob/dbb8f88671c00ecd7a7682a34d6aea3612918ad3/js/movement.js#L95"}
+      ]
+    },
+    "cyber-awareness": {
+      "sources": [
+        {"label": "Attack screen", "path": "blob/91bd9b4ff4321b1c65e27bde111d87a714824156/index.html#L12"},
+        {"label": "Response steps", "path": "blob/91bd9b4ff4321b1c65e27bde111d87a714824156/index.html#L42"}
       ]
     }
   }
