@@ -548,7 +548,8 @@ def code_item(project, record, case):
 
 
 def project_sections(owner, public, private, records, cases):
-    sections = ["## Projects"] + [project_row(owner, project, records.get(project["id"], {})) for project in public]
+    legend = ["A painted diamond marks a live demo."] if any(record.get("has_pages") for record in records.values()) else []
+    sections = ["## Projects", *legend, *(project_row(owner, project, records.get(project["id"], {})) for project in public)]
     if private:
         names = " and ".join(filter(None, (", ".join(private[:-1]), private[-1])))
         sections.append(f"<p>Private work: {escape_text(names)}. Their code is not public.</p>")

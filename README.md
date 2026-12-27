@@ -19,6 +19,8 @@
 
 ## Projects
 
+A painted diamond marks a live demo.
+
 <p><picture><img src="assets/portfolio/code.svg" width="14" align="absmiddle" alt=""></picture> <b>Saudi Market Intelligence</b> · How do raw Tadawul prices become something you can study?<br>
 Loaders feed a PyTorch model behind FastAPI, with React views for research. <a href="https://github.com/Abdulrahman-S-Asiri/saudi-market-intelligence">Code</a></p>
 

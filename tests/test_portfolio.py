@@ -203,7 +203,9 @@ class PortfolioTests(unittest.TestCase):
         }
         for name, (snapshot, has_demo) in cases.items():
             with self.subTest(name):
-                row = self.row(self.render(self.registry, snapshot), "Saudi Market Intelligence")
+                outputs = self.render(self.registry, snapshot)
+                self.assertEqual("A painted diamond marks a live demo." in self.block(outputs, "projects"), has_demo)
+                row = self.row(outputs, "Saudi Market Intelligence")
                 self.assertEqual("https://abdulrahman-s-asiri.github.io/saudi-market-intelligence/" in self.links(row), has_demo)
                 diamond, = Markup(row).attributes("img")
                 self.assertEqual(diamond["src"], f"assets/portfolio/{'demo' if has_demo else 'code'}.svg")
