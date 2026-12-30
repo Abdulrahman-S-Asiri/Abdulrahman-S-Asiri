@@ -87,17 +87,17 @@ A simulated attack screen, then the steps to take, in Arabic. <a href="https://g
 
 <!-- sources:start -->
 
-The wall shows my public GitHub activity as of 2026-12-29 (UTC).
+The wall shows my public GitHub activity as of 2026-12-30 (UTC).
 
 | Project | Source check | Last push | Latest release | Latest workflow |
 |:---|:---|:---|:---|:---|
-| <a href="https://github.com/Abdulrahman-S-Asiri/saudi-market-intelligence">Saudi Market Intelligence</a> | Current · 2026-12-29 | 2026-02-02 | None reported | None reported |
-| <a href="https://github.com/Abdulrahman-S-Asiri/Bidaya_v2">Bidaya</a> | Current · 2026-12-29 | 2026-02-02 | None reported | None reported |
-| <a href="https://github.com/Abdulrahman-S-Asiri/Data_Science_Basics">Data Science Basics</a> | Current · 2026-12-29 | 2026-02-24 | None reported | None reported |
-| <a href="https://github.com/Abdulrahman-S-Asiri/sentiment-analysis-project-Final">Sentiment Insight</a> | Current · 2026-12-29 | 2026-10-30 | None reported | None reported |
-| <a href="https://github.com/Abdulrahman-S-Asiri/Mindmaps">Mindmaps Encyclopedia</a> | Current · 2026-12-29 | 2026-12-27 | None reported | None reported |
-| <a href="https://github.com/Abdulrahman-S-Asiri/tasamuh-vr">Tasamuh VR</a> | Current · 2026-12-29 | 2026-08-02 | None reported | None reported |
-| <a href="https://github.com/Abdulrahman-S-Asiri/Cyber-Awareness">Cyber-Awareness</a> | Current · 2026-12-29 | 2025-12-19 | None reported | None reported |
+| <a href="https://github.com/Abdulrahman-S-Asiri/saudi-market-intelligence">Saudi Market Intelligence</a> | Current · 2026-12-30 | 2026-02-02 | None reported | None reported |
+| <a href="https://github.com/Abdulrahman-S-Asiri/Bidaya_v2">Bidaya</a> | Current · 2026-12-30 | 2026-02-02 | None reported | None reported |
+| <a href="https://github.com/Abdulrahman-S-Asiri/Data_Science_Basics">Data Science Basics</a> | Current · 2026-12-30 | 2026-02-24 | None reported | None reported |
+| <a href="https://github.com/Abdulrahman-S-Asiri/sentiment-analysis-project-Final">Sentiment Insight</a> | Current · 2026-12-30 | 2026-10-30 | None reported | None reported |
+| <a href="https://github.com/Abdulrahman-S-Asiri/Mindmaps">Mindmaps Encyclopedia</a> | Current · 2026-12-30 | 2026-12-27 | None reported | None reported |
+| <a href="https://github.com/Abdulrahman-S-Asiri/tasamuh-vr">Tasamuh VR</a> | Current · 2026-12-30 | 2026-08-02 | None reported | None reported |
+| <a href="https://github.com/Abdulrahman-S-Asiri/Cyber-Awareness">Cyber-Awareness</a> | Current · 2026-12-30 | 2025-12-19 | None reported | None reported |
 
 These checks cover the sources only. Model quality, production readiness and financial performance need their own evidence.
 
