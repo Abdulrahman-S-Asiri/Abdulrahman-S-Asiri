@@ -11,13 +11,13 @@
       0,
       0,
       9,
-      8,
+      1,
       0,
       0,
       0,
       0,
       10,
-      4,
+      3,
       0,
       2,
       8,
@@ -35,7 +35,7 @@
       0,
       3,
       3,
-      2,
+      0,
       0,
       0,
       20,
@@ -43,7 +43,7 @@
       0,
       5,
       8,
-      2,
+      0,
       0,
       1,
       26,
@@ -54,7 +54,7 @@
       0,
       2,
       0,
-      8
+      7
     ]
   },
   "checked_on": "2026-12-31",
@@ -75,17 +75,8 @@
       "workflow_status": "current"
     },
     "cyber-awareness": {
-      "archived": false,
-      "checked_on": "2026-12-31",
-      "has_pages": false,
-      "language": "CSS",
-      "release": null,
-      "release_status": "current",
-      "status": "current",
-      "updated_on": "2025-12-19",
-      "url": "https://github.com/Abdulrahman-S-Asiri/Cyber-Awareness",
-      "workflow": null,
-      "workflow_status": "current"
+      "checked_on": null,
+      "status": "unavailable"
     },
     "data-science-basics": {
       "archived": false,
@@ -101,17 +92,8 @@
       "workflow_status": "current"
     },
     "mindmaps": {
-      "archived": false,
-      "checked_on": "2026-12-31",
-      "has_pages": true,
-      "language": "HTML",
-      "release": null,
-      "release_status": "current",
-      "status": "current",
-      "updated_on": "2026-12-27",
-      "url": "https://github.com/Abdulrahman-S-Asiri/Mindmaps",
-      "workflow": null,
-      "workflow_status": "current"
+      "checked_on": null,
+      "status": "unavailable"
     },
     "saudi-market-intelligence": {
       "archived": false,

@@ -33,14 +33,14 @@ A runnable notebook, from NumPy to MLOps basics, with explanations in Arabic. <a
 <p><picture><img src="assets/portfolio/code.svg" width="14" align="absmiddle" alt=""></picture> <b>Sentiment Insight</b> · Which emotions are in this sentence?<br>
 A RoBERTa model behind FastAPI scores seven emotions in English text. <a href="https://github.com/Abdulrahman-S-Asiri/sentiment-analysis-project-Final">Code</a></p>
 
-<p><picture><img src="assets/portfolio/demo.svg" width="14" align="absmiddle" alt=""></picture> <b>Mindmaps Encyclopedia</b> · Can a whole field fit in one map?<br>
-30 interactive maps, generated with Python and Pyecharts. <a href="https://abdulrahman-s-asiri.github.io/Mindmaps/">Open demo</a> · <a href="https://github.com/Abdulrahman-S-Asiri/Mindmaps">Code</a></p>
+<p><picture><img src="assets/portfolio/code.svg" width="14" align="absmiddle" alt=""></picture> <b>Mindmaps Encyclopedia</b> · Can a whole field fit in one map?<br>
+30 interactive maps, generated with Python and Pyecharts. Source unavailable</p>
 
 <p><picture><img src="assets/portfolio/demo.svg" width="14" align="absmiddle" alt=""></picture> <b>Tasamuh VR</b> · What if you could walk through forgiveness?<br>
 An Arabic VR story with three endings, on a computer, phone or Quest. <a href="https://abdulrahman-s-asiri.github.io/tasamuh-vr/">Open demo</a> · <a href="https://github.com/Abdulrahman-S-Asiri/tasamuh-vr">Code</a></p>
 
 <p><picture><img src="assets/portfolio/code.svg" width="14" align="absmiddle" alt=""></picture> <b>Cyber-Awareness</b> · What do you do right after a breach?<br>
-A simulated attack screen, then the steps to take, in Arabic. <a href="https://github.com/Abdulrahman-S-Asiri/Cyber-Awareness">Code</a></p>
+A simulated attack screen, then the steps to take, in Arabic. Source unavailable</p>
 
 <p>Private work: Stock Agents, CodeForge and Stock_101. Their code is not public.</p>
 
@@ -48,7 +48,6 @@ A simulated attack screen, then the steps to take, in Arabic. <a href="https://g
 <summary>Run something now</summary>
 <ul>
 <li><b>Data Science Basics</b> · Open the notebook in Colab and run its cells in order. Colab asks you to sign in with Google before it runs code. <a href="https://colab.research.google.com/github/Abdulrahman-S-Asiri/Data_Science_Basics/blob/043375eb72da8f4ade97860bd9674c3441ad49cc/Data_Science_Basics.ipynb">Open in Colab</a></li>
-<li><b>Mindmaps Encyclopedia</b> · Pick a field from the menu, then click a branch to fold it. <a href="https://abdulrahman-s-asiri.github.io/Mindmaps/">Open demo</a></li>
 <li><b>Tasamuh VR</b> · Choose a character, then walk through one of the two doors. Move with the arrow keys on a computer or the on-screen stick on a phone. <a href="https://abdulrahman-s-asiri.github.io/tasamuh-vr/">Open demo</a></li>
 </ul>
 </details>
@@ -65,12 +64,8 @@ A simulated attack screen, then the steps to take, in Arabic. <a href="https://g
 <a href="https://github.com/Abdulrahman-S-Asiri/Data_Science_Basics/blob/043375eb72da8f4ade97860bd9674c3441ad49cc/Data_Science_Basics.ipynb">Exercise notebook</a> · <a href="https://github.com/Abdulrahman-S-Asiri/Data_Science_Basics/blob/043375eb72da8f4ade97860bd9674c3441ad49cc/Data_Science_Basics_Solve.ipynb">Worked notebook</a></li>
 <li><b>Sentiment Insight</b> · Python, PyTorch, FastAPI<br>
 <a href="https://github.com/Abdulrahman-S-Asiri/sentiment-analysis-project-Final/blob/7cc612f5777c743880f39f80492b88fb35ea0aea/backend/load_model.py#L45">Emotion scoring</a> · <a href="https://github.com/Abdulrahman-S-Asiri/sentiment-analysis-project-Final/blob/7cc612f5777c743880f39f80492b88fb35ea0aea/backend/routers/predict_router.py#L27">Prediction API</a></li>
-<li><b>Mindmaps Encyclopedia</b> · Python, Pyecharts, HTML<br>
-<a href="https://github.com/Abdulrahman-S-Asiri/Mindmaps/blob/1bfb09e07c933b869bc0fd0f23c6a95bc7f178f5/src/biology_mindmap.py">Biology map script</a> · <a href="https://github.com/Abdulrahman-S-Asiri/Mindmaps/blob/1bfb09e07c933b869bc0fd0f23c6a95bc7f178f5/index.html">Menu page</a></li>
 <li><b>Tasamuh VR</b> · JavaScript, A-Frame, WebXR<br>
 <a href="https://github.com/Abdulrahman-S-Asiri/tasamuh-vr/blob/dbb8f88671c00ecd7a7682a34d6aea3612918ad3/js/config.js#L69">Story choices</a> · <a href="https://github.com/Abdulrahman-S-Asiri/tasamuh-vr/blob/dbb8f88671c00ecd7a7682a34d6aea3612918ad3/js/doors.js#L218">Walk-through doors</a> · <a href="https://github.com/Abdulrahman-S-Asiri/tasamuh-vr/blob/dbb8f88671c00ecd7a7682a34d6aea3612918ad3/js/movement.js#L95">Movement</a></li>
-<li><b>Cyber-Awareness</b> · HTML, CSS, JavaScript<br>
-<a href="https://github.com/Abdulrahman-S-Asiri/Cyber-Awareness/blob/91bd9b4ff4321b1c65e27bde111d87a714824156/index.html#L12">Attack screen</a> · <a href="https://github.com/Abdulrahman-S-Asiri/Cyber-Awareness/blob/91bd9b4ff4321b1c65e27bde111d87a714824156/index.html#L42">Response steps</a></li>
 </ul>
 </details>
 
@@ -95,9 +90,9 @@ The wall shows my public GitHub activity as of 2026-12-31 (UTC).
 | <a href="https://github.com/Abdulrahman-S-Asiri/Bidaya_v2">Bidaya</a> | Current · 2026-12-31 | 2026-02-02 | None reported | None reported |
 | <a href="https://github.com/Abdulrahman-S-Asiri/Data_Science_Basics">Data Science Basics</a> | Current · 2026-12-31 | 2026-02-24 | None reported | None reported |
 | <a href="https://github.com/Abdulrahman-S-Asiri/sentiment-analysis-project-Final">Sentiment Insight</a> | Current · 2026-12-31 | 2026-10-30 | None reported | None reported |
-| <a href="https://github.com/Abdulrahman-S-Asiri/Mindmaps">Mindmaps Encyclopedia</a> | Current · 2026-12-31 | 2026-12-27 | None reported | None reported |
+| Mindmaps Encyclopedia | Unavailable | | | |
 | <a href="https://github.com/Abdulrahman-S-Asiri/tasamuh-vr">Tasamuh VR</a> | Current · 2026-12-31 | 2026-08-02 | None reported | None reported |
-| <a href="https://github.com/Abdulrahman-S-Asiri/Cyber-Awareness">Cyber-Awareness</a> | Current · 2026-12-31 | 2025-12-19 | None reported | None reported |
+| Cyber-Awareness | Unavailable | | | |
 
 These checks cover the sources only. Model quality, production readiness and financial performance need their own evidence.
 
