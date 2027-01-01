@@ -1,6 +1,6 @@
 {
   "activity": {
-    "checked_on": "2026-12-31",
+    "checked_on": "2027-01-01",
     "first_week": "2026-01-04",
     "weeks": [
       1,
@@ -57,13 +57,13 @@
       7
     ]
   },
-  "checked_on": "2026-12-31",
+  "checked_on": "2027-01-01",
   "discovered": [],
   "discovery_status": "current",
   "projects": {
     "bidaya": {
       "archived": false,
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "has_pages": false,
       "language": "Python",
       "release": null,
@@ -80,7 +80,7 @@
     },
     "data-science-basics": {
       "archived": false,
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "has_pages": false,
       "language": "Jupyter Notebook",
       "release": null,
@@ -97,7 +97,7 @@
     },
     "saudi-market-intelligence": {
       "archived": false,
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "has_pages": false,
       "language": "HTML",
       "release": null,
@@ -110,7 +110,7 @@
     },
     "sentiment-insight": {
       "archived": false,
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "has_pages": false,
       "language": "Python",
       "release": null,
@@ -123,7 +123,7 @@
     },
     "tasamuh-vr": {
       "archived": false,
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "has_pages": true,
       "language": "JavaScript",
       "release": null,

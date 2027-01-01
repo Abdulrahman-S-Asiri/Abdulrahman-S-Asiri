@@ -82,16 +82,16 @@ A simulated attack screen, then the steps to take, in Arabic. Source unavailable
 
 <!-- sources:start -->
 
-The wall shows my public GitHub activity as of 2026-12-31 (UTC).
+The wall shows my public GitHub activity as of 2027-01-01 (UTC).
 
 | Project | Source check | Last push | Latest release | Latest workflow |
 |:---|:---|:---|:---|:---|
-| <a href="https://github.com/Abdulrahman-S-Asiri/saudi-market-intelligence">Saudi Market Intelligence</a> | Current · 2026-12-31 | 2026-02-02 | None reported | None reported |
-| <a href="https://github.com/Abdulrahman-S-Asiri/Bidaya_v2">Bidaya</a> | Current · 2026-12-31 | 2026-02-02 | None reported | None reported |
-| <a href="https://github.com/Abdulrahman-S-Asiri/Data_Science_Basics">Data Science Basics</a> | Current · 2026-12-31 | 2026-02-24 | None reported | None reported |
-| <a href="https://github.com/Abdulrahman-S-Asiri/sentiment-analysis-project-Final">Sentiment Insight</a> | Current · 2026-12-31 | 2026-10-30 | None reported | None reported |
+| <a href="https://github.com/Abdulrahman-S-Asiri/saudi-market-intelligence">Saudi Market Intelligence</a> | Current · 2027-01-01 | 2026-02-02 | None reported | None reported |
+| <a href="https://github.com/Abdulrahman-S-Asiri/Bidaya_v2">Bidaya</a> | Current · 2027-01-01 | 2026-02-02 | None reported | None reported |
+| <a href="https://github.com/Abdulrahman-S-Asiri/Data_Science_Basics">Data Science Basics</a> | Current · 2027-01-01 | 2026-02-24 | None reported | None reported |
+| <a href="https://github.com/Abdulrahman-S-Asiri/sentiment-analysis-project-Final">Sentiment Insight</a> | Current · 2027-01-01 | 2026-10-30 | None reported | None reported |
 | Mindmaps Encyclopedia | Unavailable | | | |
-| <a href="https://github.com/Abdulrahman-S-Asiri/tasamuh-vr">Tasamuh VR</a> | Current · 2026-12-31 | 2026-08-02 | None reported | None reported |
+| <a href="https://github.com/Abdulrahman-S-Asiri/tasamuh-vr">Tasamuh VR</a> | Current · 2027-01-01 | 2026-08-02 | None reported | None reported |
 | Cyber-Awareness | Unavailable | | | |
 
 These checks cover the sources only. Model quality, production readiness and financial performance need their own evidence.
